@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Private Scripts</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+body{
+    margin:0;
+    font-family: Tahoma, Arial;
+    background:#0b1220;
+    color:#ffffff;
+}
+
+.wrapper{
+    display:flex;
+    justify-content:flex-end;
+    padding:40px;
+}
+
+.sidebar{
+    width:330px;
+    display:flex;
+    flex-direction:column;
+    gap:16px;
+}
+
+.box{
+    background:#020617;
+    border:1px solid #334155;
+    border-radius:14px;
+    padding:20px;
+    cursor:pointer;
+    transition:.25s;
+}
+
+.box:hover{
+    border-color:#38bdf8;
+    transform:translateY(-4px);
+    box-shadow:0 10px 30px rgba(56,189,248,.15);
+}
+
+.box h2{
+    margin:0;
+    font-size:18px;
+    color:#38bdf8;
+}
+
+.box span{
+    display:block;
+    margin-top:8px;
+    font-size:13px;
+    color:#cbd5f5;
+}
+</style>
+</head>
+
+<body>
+
+<div class="wrapper">
+    <div class="sidebar">
+
+        <!-- Kirka -->
+        <div class="box" onclick="openLink('https://drive.google.com/file/d/1OPFZsVQnrajlD5H3SmUR75ahfRWo_hoi/view?usp=sharing')">
+            <h2>Kirka Hack</h2>
+            <span>Open Google Drive file</span>
+        </div>
+
+        <!-- Krunker -->
+        <div class="box" onclick="openLink('https://drive.google.com/file/d/1G2LLKzUefdO4MZ5aOsucLbnWXYtUalHr/view?usp=sharing')">
+            <h2>Krunker Hack</h2>
+            <span>Open Google Drive file</span>
+        </div>
+
+    </div>
+</div>
+
+<script>
+function openLink(url){
+    window.open(url, "_blank");
+}
+</script>
+
+</body>
+</html>
